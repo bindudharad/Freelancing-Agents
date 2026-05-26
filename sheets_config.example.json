@@ -1,0 +1,5 @@
+{
+  "spreadsheet_id": "your_google_sheet_id_here",
+  "credentials_file": "service_account.json",
+  "worksheet_name": "Jobs"
+}
